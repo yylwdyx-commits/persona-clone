@@ -1,0 +1,18 @@
+{
+  "name": "persona-clone-example",
+  "version": "0.1.0",
+  "description": "Minimal reference implementation of the persona-clone methodology.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx clone.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.60.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
